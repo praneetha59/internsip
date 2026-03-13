@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest-100: #d1fae5;
+  --color-forest-200: #a7f3d0;
+  --color-forest-500: #10b981;
+  --color-forest-900: #064e3b;
+
+  --color-ocean-100: #e0f2fe;
+  --color-ocean-200: #bae6fd;
+  --color-ocean-500: #0ea5e9;
+  --color-ocean-900: #0c4a6e;
+
+  --color-mountain-100: #f1f5f9;
+  --color-mountain-200: #e2e8f0;
+  --color-mountain-500: #64748b;
+  --color-mountain-900: #0f172a;
+}
+
+body {
+  margin: 0;
+  background-color: #f8fafc;
+  color: #0f172a;
+}
